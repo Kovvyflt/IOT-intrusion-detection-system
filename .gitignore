@@ -1,0 +1,14 @@
+# Ignore large data files
+*.csv
+*.pkl
+*.joblib
+*.h5
+*.pth
+
+# Ignore virtual environment
+.venv/
+venv/
+
+# Ignore PyCharm settings
+.idea/
+__pycache__/
